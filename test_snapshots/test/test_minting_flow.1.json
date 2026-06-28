@@ -33,6 +33,7 @@
         }
       ]
     ],
+    [],
     []
   ],
   "ledger": {
@@ -84,6 +85,46 @@
                         "key": {
                           "vec": [
                             {
+                              "symbol": "AllowedArchetypes"
+                            }
+                          ]
+                        },
+                        "val": {
+                          "vec": [
+                            {
+                              "symbol": "builder"
+                            },
+                            {
+                              "symbol": "architect"
+                            },
+                            {
+                              "symbol": "defi"
+                            },
+                            {
+                              "symbol": "patron"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "key": {
+                          "vec": [
+                            {
+                              "symbol": "UserCount"
+                            },
+                            {
+                              "address": "CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHK3M"
+                            }
+                          ]
+                        },
+                        "val": {
+                          "u32": 1
+                        }
+                      },
+                      {
+                        "key": {
+                          "vec": [
+                            {
                               "symbol": "Wrap"
                             },
                             {
@@ -114,18 +155,18 @@
                             },
                             {
                               "key": {
-                                "symbol": "period"
+                                "symbol": "minted_at"
                               },
                               "val": {
-                                "symbol": "jan2024"
+                                "u64": 0
                               }
                             },
                             {
                               "key": {
-                                "symbol": "timestamp"
+                                "symbol": "period"
                               },
                               "val": {
-                                "u64": 0
+                                "symbol": "jan2024"
                               }
                             }
                           ]
@@ -138,7 +179,7 @@
             },
             "ext": "v0"
           },
-          4095
+          6307200
         ]
       ],
       [
@@ -192,7 +233,7 @@
             },
             "ext": "v0"
           },
-          4095
+          6307200
         ]
       ]
     ]
@@ -396,21 +437,70 @@
                 },
                 {
                   "key": {
+                    "symbol": "minted_at"
+                  },
+                  "val": {
+                    "u64": 0
+                  }
+                },
+                {
+                  "key": {
                     "symbol": "period"
                   },
                   "val": {
                     "symbol": "jan2024"
                   }
-                },
-                {
-                  "key": {
-                    "symbol": "timestamp"
-                  },
-                  "val": {
-                    "u64": 0
-                  }
                 }
               ]
+            }
+          }
+        }
+      },
+      "failed_call": false
+    },
+    {
+      "event": {
+        "ext": "v0",
+        "contract_id": null,
+        "type_": "diagnostic",
+        "body": {
+          "v0": {
+            "topics": [
+              {
+                "symbol": "fn_call"
+              },
+              {
+                "bytes": "0000000000000000000000000000000000000000000000000000000000000001"
+              },
+              {
+                "symbol": "get_user_count"
+              }
+            ],
+            "data": {
+              "address": "CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHK3M"
+            }
+          }
+        }
+      },
+      "failed_call": false
+    },
+    {
+      "event": {
+        "ext": "v0",
+        "contract_id": "0000000000000000000000000000000000000000000000000000000000000001",
+        "type_": "diagnostic",
+        "body": {
+          "v0": {
+            "topics": [
+              {
+                "symbol": "fn_return"
+              },
+              {
+                "symbol": "get_user_count"
+              }
+            ],
+            "data": {
+              "u32": 1
             }
           }
         }
