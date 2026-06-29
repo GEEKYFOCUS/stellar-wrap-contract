@@ -68,6 +68,37 @@
                         "key": {
                           "vec": [
                             {
+                              "symbol": "AllowedArchetypes"
+                            }
+                          ]
+                        },
+                        "val": {
+                          "vec": [
+                            {
+                              "symbol": "builder"
+                            },
+                            {
+                              "symbol": "arch"
+                            },
+                            {
+                              "symbol": "architect"
+                            },
+                            {
+                              "symbol": "soroban"
+                            },
+                            {
+                              "symbol": "defi"
+                            },
+                            {
+                              "symbol": "patron"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "key": {
+                          "vec": [
+                            {
                               "symbol": "SchemaVersion"
                             }
                           ]
